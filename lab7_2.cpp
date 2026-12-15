@@ -21,6 +21,6 @@ int main(){
     }
     
     cout << "#Even numbers = " << even;
-    cout << "#Odd numbers = " << odd;
+    cout << "\n" << "#Odd numbers = " << odd;
     return 0;
 }
